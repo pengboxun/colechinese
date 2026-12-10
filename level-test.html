@@ -1,0 +1,289 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Free Chinese Level Test (TOCFL &amp; HSK estimate) | Cole Peterson</title>
+<meta name="description" content="Find your Mandarin level in about 5 minutes. A free reading and vocabulary quiz with Traditional characters that estimates your TOCFL and HSK level. By Cole Peterson, Chinese tutor in Taipei.">
+<meta name="author" content="Cole Peterson">
+<!-- TODO: replace https://www.example.com/ with your real domain -->
+<link rel="canonical" href="https://www.example.com/level-test.html">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Free Chinese Level Test | Cole Peterson">
+<meta property="og:description" content="Find your Mandarin level in about 5 minutes. Estimates your TOCFL and HSK level.">
+<meta property="og:url" content="https://www.example.com/level-test.html">
+<meta property="og:image" content="https://www.example.com/og-image.jpg">
+<meta name="theme-color" content="#1b6b46">
+<link rel="icon" type="image/png" href="favicon.png">
+<link rel="apple-touch-icon" href="apple-touch-icon.png">
+<style>
+:root{
+  --g900:#0e3b29; --g800:#14513a; --g700:#1b6b46; --g600:#23805a; --g200:#cfe6da; --g100:#e6f3ec; --g50:#f3f9f5;
+  --ink:#1c2420; --grey700:#434d48; --grey500:#6a746f; --grey300:#cfd5d1; --grey200:#e3e7e4; --grey100:#f2f5f3;
+  --shadow:0 1px 2px rgba(14,59,41,.06),0 8px 24px rgba(14,59,41,.07);
+  --serif:ui-serif,"Iowan Old Style","Palatino Linotype",Palatino,Georgia,"Noto Serif TC","Songti TC","PMingLiU",serif;
+  --sans:system-ui,-apple-system,"Segoe UI","Helvetica Neue","Noto Sans TC","PingFang TC","Microsoft JhengHei",Arial,sans-serif;
+}
+*{box-sizing:border-box}
+body{margin:0;font-family:var(--sans);color:var(--ink);background:linear-gradient(#fff,var(--g50));line-height:1.65;font-size:17px;-webkit-font-smoothing:antialiased;min-height:100vh}
+a{color:var(--g700)}
+h1,h2,h3{font-family:var(--serif);font-weight:600;line-height:1.15;letter-spacing:-.01em;margin:0 0 .5em;color:var(--g900);text-wrap:balance}
+h1{font-size:clamp(2rem,5vw,3rem)} h2{font-size:clamp(1.6rem,3.4vw,2.2rem)}
+p{margin:0 0 1em;text-wrap:pretty}
+.wrap{max-width:1120px;margin:0 auto;padding:0 24px}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;padding:14px 26px;border-radius:999px;font:600 1rem var(--sans);text-decoration:none;border:2px solid transparent;cursor:pointer;transition:transform .15s,background .15s}
+.btn:hover{transform:translateY(-1px)}
+.btn-primary{background:var(--g700);color:#fff;box-shadow:0 6px 18px rgba(27,107,70,.28)}
+.btn-primary:hover{background:var(--g800)}
+.btn-ghost{background:#fff;color:var(--g800);border-color:var(--g600)}
+.btn-ghost:hover{background:var(--g50)}
+.btn[disabled]{opacity:.45;cursor:not-allowed;transform:none;box-shadow:none}
+.btn-text{background:none;border:0;color:var(--grey700);font:500 .95rem var(--sans);cursor:pointer;padding:12px 14px;border-radius:999px;min-height:44px}
+.btn-text:hover{color:var(--g700);background:var(--g50)}
+.btn-text[disabled]{opacity:.35;cursor:not-allowed}
+.btn:focus-visible,a:focus-visible,button:focus-visible,input:focus-visible+label{outline:3px solid var(--g600);outline-offset:3px}
+.eyebrow{display:inline-block;font-size:.8rem;font-weight:700;letter-spacing:.14em;text-transform:uppercase;color:var(--g700);margin-bottom:12px}
+.skip{position:absolute;left:-999px;top:8px;background:#fff;color:var(--g900);padding:10px 16px;border-radius:8px;z-index:100;font-weight:600}
+.skip:focus{left:16px}
+
+header.nav{position:sticky;top:0;z-index:50;background:rgba(255,255,255,.9);-webkit-backdrop-filter:saturate(1.4) blur(10px);backdrop-filter:saturate(1.4) blur(10px);border-bottom:1px solid var(--grey200)}
+.nav .wrap{display:flex;align-items:center;justify-content:space-between;height:68px;gap:12px}
+.brand{flex:none;white-space:nowrap;min-height:44px;display:flex;align-items:center;gap:10px;text-decoration:none;color:var(--g900);font-family:var(--serif);font-weight:600;font-size:1.15rem}
+.brand img{width:44px;height:44px}
+.nav-r{display:flex;align-items:center;gap:8px}
+.nav-r a.back{color:var(--grey700);text-decoration:none;font-weight:500;font-size:.95rem;padding:10px 8px;white-space:nowrap}
+.nav-r a.back:hover{color:var(--g700)}
+.nav-r .btn{padding:10px 20px;font-size:.92rem;white-space:nowrap}
+@media(max-width:400px){.nav .wrap{padding:0 16px}.brand{font-size:1rem;gap:8px}.brand img{width:36px;height:36px}.nav-r .btn{padding:8px 12px;font-size:.85rem}}
+@media(max-width:340px){.nav-r a.back{display:none}}
+
+main{padding:56px 0 80px}
+.stage{max-width:760px;margin:0 auto;padding:0 24px}
+.card{background:#fff;border:1px solid var(--grey200);border-radius:28px;box-shadow:var(--shadow);padding:44px}
+@media(max-width:600px){.card{padding:26px 20px;border-radius:22px}main{padding:32px 0 56px}}
+.lead{font-size:1.12rem;color:var(--grey700)}
+.facts{list-style:none;padding:0;margin:0 0 26px;display:grid;gap:10px}
+.facts li{position:relative;padding-left:30px;color:var(--grey700)}
+.facts li::before{content:"";position:absolute;left:0;top:7px;width:14px;height:14px;border-radius:50%;background:var(--g700)}
+.small{font-size:.9rem;color:var(--grey500)}
+[hidden]{display:none!important}
+
+.progress{height:8px;background:var(--grey100);border-radius:99px;overflow:hidden;margin-bottom:10px}
+.progress>i{display:block;height:100%;width:0;background:var(--g600);border-radius:99px;transition:width .3s}
+.qmeta{display:flex;justify-content:space-between;color:var(--grey500);font-size:.9rem;margin-bottom:26px}
+fieldset{border:0;margin:0;padding:0;min-width:0}
+legend{padding:0;width:100%}
+.stem{font-size:1.4rem;line-height:1.7;margin:0 0 24px;color:var(--ink);font-family:var(--sans)}
+.stem.en{font-size:1.2rem}
+.stem .sp{display:block}
+.stem .qq{margin-top:1.1em;font-weight:600}
+.opts{display:grid;gap:12px}
+.opt input{position:absolute;opacity:0;pointer-events:none}
+.opt label{display:flex;align-items:center;gap:14px;padding:16px 18px;min-height:56px;border:2px solid var(--grey200);border-radius:16px;font-size:1.3rem;cursor:pointer;background:#fff;transition:border-color .15s,background .15s}
+.opt label::before{content:"";flex:none;width:22px;height:22px;border-radius:50%;border:2px solid var(--grey300);background:#fff;transition:all .15s}
+.opt label:hover{border-color:var(--g200);background:var(--g50)}
+.opt input:checked+label{border-color:var(--g700);background:var(--g50)}
+.opt input:checked+label::before{border-color:var(--g700);background:var(--g700);box-shadow:inset 0 0 0 4px #fff}
+.opt input:focus-visible+label{outline:3px solid var(--g600);outline-offset:2px}
+.actions{display:flex;align-items:center;gap:8px;margin-top:28px;flex-wrap:wrap}
+.actions .grow{flex:1}
+@media(max-width:480px){.actions .btn{flex:1 1 100%;order:-1}.actions .grow{display:none}}
+
+.result-head .big{font-family:var(--serif);font-size:clamp(2rem,6vw,3rem);color:var(--g800);line-height:1.1;margin:6px 0 10px}
+.chips{display:flex;flex-wrap:wrap;gap:10px;margin:18px 0 6px}
+.chip{background:var(--g100);color:var(--g900);border-radius:999px;padding:8px 16px;font-weight:600;font-size:.95rem}
+.bands{margin:26px 0;display:grid;gap:12px}
+.band{display:grid;grid-template-columns:150px 1fr auto;gap:14px;align-items:center;font-size:.95rem}
+.band .nm{color:var(--grey700)}
+.dots{display:flex;gap:6px}
+.dots i{width:100%;max-width:48px;height:10px;border-radius:99px;background:var(--grey200)}
+.dots i.on{background:var(--g600)}
+.band .sc{color:var(--grey500);font-variant-numeric:tabular-nums;white-space:nowrap}
+.band.skipped{opacity:.45}
+@media(max-width:520px){.band{grid-template-columns:1fr auto}.band .dots{grid-column:1/-1;grid-row:2}}
+.next{background:var(--g50);border:1px solid var(--g200);border-radius:18px;padding:22px 24px;margin:24px 0}
+.next h3{font-size:1.15rem;margin-bottom:.35em}
+.next p{margin:0;color:var(--grey700)}
+.cta-box{background:radial-gradient(120% 140% at 0% 0%,#1b6b46 0%,#14513a 45%,#0e3b29 100%);color:#dcebe3;border-radius:22px;padding:30px 28px;margin-top:28px}
+.cta-box h3{color:#fff;font-size:1.4rem}
+.cta-box p{color:#bcd6c8}
+.cta-row{display:flex;flex-wrap:wrap;gap:12px;margin-top:6px}
+.cta-box .btn-light{background:#fff;color:var(--g800)}
+.cta-box .btn-light:hover{background:var(--g100)}
+.cta-box .btn-ghost{background:transparent;color:#fff;border-color:rgba(255,255,255,.55)}
+.cta-box .btn-ghost:hover{background:rgba(255,255,255,.1)}
+.cta-box .btn:focus-visible{outline-color:#fff}
+.note{margin-top:22px;font-size:.88rem;color:var(--grey500);line-height:1.55}
+.toast{font-size:.9rem;color:#dcebe3;margin-top:12px;min-height:1.4em}
+@media(prefers-reduced-motion:reduce){*{transition:none!important;scroll-behavior:auto!important}}
+</style>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="nav">
+  <div class="wrap">
+    <a class="brand" href="index.html" aria-label="Cole Peterson, Chinese tutor, home"><img src="logo-nav.png" width="44" height="44" alt=""><span>Cole Peterson</span></a>
+    <div class="nav-r">
+      <a class="back" href="index.html">Back to site</a>
+      <a class="btn btn-primary" href="index.html#contact">Free call</a>
+    </div>
+  </div>
+</header>
+
+<main id="main">
+<div class="stage">
+
+  <!-- INTRO -->
+  <section class="card" id="intro" aria-labelledby="intro-h">
+    <span class="eyebrow">Free level test</span>
+    <h1 id="intro-h">What's your Chinese level?</h1>
+    <p class="lead">Answer a few reading and vocabulary questions and get an estimate of your TOCFL and HSK level, plus a suggestion for where to start.</p>
+    <ul class="facts">
+      <li>Takes about 5 minutes. Up to 20 questions, starting easy and getting harder.</li>
+      <li>Traditional characters, with no pinyin. It stops once the questions get too hard, so you won't be stuck on material you haven't learned.</li>
+      <li>Not sure? Pick "I don't know". It's better than guessing.</li>
+      <li>Nothing you answer is saved or sent anywhere.</li>
+    </ul>
+    <button class="btn btn-primary" id="start" type="button">Start the test</button>
+    <p class="note">This is an informal estimate of reading, vocabulary and grammar only. It is not an official TOCFL or HSK score and does not test speaking or listening.</p>
+  </section>
+
+  <!-- QUESTION -->
+  <section class="card" id="quiz" hidden aria-label="Question">
+    <div class="progress" aria-hidden="true"><i id="bar"></i></div>
+    <div class="qmeta"><span id="qnum" aria-live="polite"></span><span>Up to 20 questions</span></div>
+    <fieldset id="qset">
+      <legend><p class="stem" id="stem"></p></legend>
+      <div class="opts" id="opts"></div>
+    </fieldset>
+    <div class="actions">
+      <button class="btn-text" id="back" type="button">&larr; Back</button>
+      <button class="btn-text" id="idk" type="button">I don't know</button>
+      <span class="grow"></span>
+      <button class="btn btn-primary" id="next" type="button" disabled>Next</button>
+    </div>
+  </section>
+
+  <!-- RESULT -->
+  <section class="card" id="result" hidden aria-labelledby="res-h" tabindex="-1">
+    <div class="result-head">
+      <span class="eyebrow">Your estimate</span>
+      <h2 id="res-h">You're likely around</h2>
+      <p class="big" id="res-level"></p>
+      <div class="chips"><span class="chip" id="res-tocfl"></span><span class="chip" id="res-hsk"></span></div>
+    </div>
+    <div class="bands" id="bands" aria-label="Score by level"></div>
+    <div class="next"><h3>Where to start</h3><p id="res-next"></p></div>
+
+    <div class="cta-box">
+      <h3>Want me to go over this with you?</h3>
+      <p>Book a free 20-minute call. I'll look at your result, ask a few questions and suggest a plan. No cost, no commitment.</p>
+      <div class="cta-row">
+        <a class="btn btn-light" id="mail" href="#">Email me your result</a>
+        <button class="btn btn-ghost" id="line" type="button">Copy your result and open LINE</button>
+      </div>
+      <p class="toast" id="toast" role="status"></p>
+    </div>
+    <p class="note">This is an estimate only, and it may be off by about one level in either direction. It tests reading, vocabulary and grammar, not speaking or listening, and it is not an official TOCFL or HSK result. Only an official exam certifies your level. TOCFL levels follow Taiwan's official vocabulary list; the HSK comparison is approximate.</p>
+    <p style="margin-top:18px"><button class="btn btn-ghost" id="again" type="button">Take it again</button></p>
+  </section>
+
+</div>
+</main>
+
+<script>
+(function(){
+var ITEMS=[{"band": 1, "stem": "今天是星期一，＿＿＿是星期二。", "options": ["昨天", "明天", "後天", "去年"], "answer": 1}, {"band": 1, "stem": "Which word means \"expensive\"?", "options": ["貴", "便宜", "高", "大"], "answer": 0}, {"band": 1, "stem": "Which word means \"airplane\"?", "options": ["火車", "公車", "飛機", "計程車"], "answer": 2}, {"band": 1, "stem": "哥哥＿＿＿我高。", "options": ["跟", "和", "比", "都"], "answer": 2}, {"band": 2, "stem": "我今天早上起床太晚，所以上課＿＿＿了。", "options": ["擔心", "習慣", "遲到", "練習"], "answer": 2}, {"band": 2, "stem": "這個問題很＿＿＿，小孩也會做。", "options": ["簡單", "麻煩", "奇怪", "辛苦"], "answer": 0}, {"band": 2, "stem": "桌子下面有一＿＿＿貓。", "options": ["個", "條", "件", "隻"], "answer": 3}, {"band": 2, "stem": "我＿＿＿吃過晚飯了，不想再吃。", "options": ["已經", "還", "正在", "常"], "answer": 0}, {"band": 3, "stem": "他每天都＿＿＿工作太累，可是又不想換工作。", "options": ["拒絕", "道歉", "感謝", "抱怨"], "answer": 3}, {"band": 3, "stem": "他最近太忙了，早上＿＿＿連飯都沒有時間吃。", "options": ["如果", "甚至", "雖然", "因為"], "answer": 1}, {"band": 3, "stem": "假如明天不下雨，我們＿＿＿去爬山。", "options": ["就", "卻", "反而", "可是"], "answer": 0}, {"band": 3, "stem": "我的同事小林每天都最早到公司。他說早上人少，比較安靜，可以專心做事。\n小林為什麼要早一點到公司？", "options": ["因為公司早上特別吵", "因為他家離公司很近", "因為老闆要他早點到", "因為他想安靜地做事"], "answer": 3}, {"band": 4, "stem": "他正在睡覺，請你不要去＿＿＿他。", "options": ["打斷", "打扮", "打包", "打擾"], "answer": 3}, {"band": 4, "stem": "＿＿＿明天下大雨，比賽＿＿＿不會取消。", "options": ["因為……所以", "既然……就", "即使……也", "除非……才"], "answer": 2}, {"band": 4, "stem": "弟弟的房間總是很亂。媽媽勸他整理好幾次，他都說等一下。昨天他找不到手機，找了一個小時，所以今天他決定一定要整理。\n弟弟為什麼決定整理房間？", "options": ["因為媽媽已經非常生氣", "因為他的手機已經壞掉", "因為朋友星期天要來玩", "因為找東西浪費很多時間"], "answer": 3}, {"band": 4, "stem": "這家餐廳的菜很好吃，可是價錢貴，服務也慢。上星期朋友過生日，我們去那裡吃飯，訂位時沒有說是生日，結果等了四十分鐘才上第一道菜。後來經理出來道歉，還送我們一盤水果。\n經理為什麼送水果？", "options": ["因為是生日", "表示歉意", "水果太多", "想請客人多點菜"], "answer": 1}, {"band": 5, "stem": "他對工作不認真，每次主管問起進度，他都只是＿＿＿了事。", "options": ["安撫", "效勞", "敷衍", "辯護"], "answer": 2}, {"band": 5, "stem": "＿＿＿你事先把話說清楚，這場誤會就不會發生了。", "options": ["固然", "何況", "倘若", "以免"], "answer": 2}, {"band": 5, "stem": "近年來，許多學校規定學生上課時不得使用手機。老師發現，手機一收起來，學生回答問題的次數明顯增加，成績也慢慢提高。不過，有些家長擔心孩子遇到急事時聯絡不到人。因此有些學校改成讓學生把手機交給老師保管，下課再拿回去；家長若有急事，可以打電話到學校，由老師轉告學生。\n學校這樣改的主要目的是什麼？", "options": ["讓學生一整天都不能用手機", "同時顧到上課和緊急聯絡", "讓老師有機會檢查學生的電話", "減少家長和老師的聯絡"], "answer": 1}, {"band": 5, "stem": "他們兩人合作了十幾年，默契十足，常常一個眼神就知道對方要做什麼。可是上次開會，兩人的意見卻完全相反，爭論了一個多小時。事後他們才發現，原因是過去太習慣不說明，這次各自以為對方懂自己的想法。\n這次爭論的主要原因是什麼？", "options": ["他們的感情已經不如以前", "他們對公司的計畫都很不滿意", "兩人都以為對方不用說也懂", "其中一人已經決定離開公司"], "answer": 2}];
+var LINE_URL='https://line.me/ti/p/~cole.peterson',EMAIL='colemattpeterson@gmail.com';
+var BAND_NAMES=['Novice (TOCFL pre-level)','TOCFL Level 1–2','TOCFL Level 3','TOCFL Level 4','TOCFL Level 5'];
+var RESULTS=[
+ {level:'Beginner',tocfl:'TOCFL Novice 1–2',hsk:'approx. HSK 1 or below',next:"You're at the very start, which is a great place to learn good habits. We'd begin with pronunciation and tones, the most useful everyday words and phrases, and basic Traditional character reading."},
+ {level:'Elementary',tocfl:'TOCFL Novice 2 – Level 1',hsk:'approx. HSK 1–2',next:"You know the basics. A good next step is building sentence patterns for daily life, steady vocabulary growth, and getting comfortable ordering, asking and answering in real situations."},
+ {level:'Upper elementary',tocfl:'TOCFL Level 2–3',hsk:'approx. HSK 2–3',next:"You can handle everyday topics. Now it's about longer sentences, common grammar patterns like 把 and 被, and conversation practice so what you know comes out smoothly."},
+ {level:'Intermediate',tocfl:'TOCFL Level 3–4',hsk:'approx. HSK 3–4',next:"You're ready to talk about more than daily life. We'd work on reading longer texts, connecting ideas with natural connectives, and sounding less like a textbook."},
+ {level:'Upper intermediate',tocfl:'TOCFL Level 4–5',hsk:'approx. HSK 4–5',next:"You have a strong base. The gains now come from nuance: near-synonyms, register, idioms, and reading authentic articles and news at speed."},
+ {level:'Advanced',tocfl:'TOCFL Level 5 or above',hsk:'approx. HSK 5–6',next:"You're at an advanced level. The best use of time is polishing: formal writing, idioms and set phrases, tricky grammar, and test preparation if you're aiming for TOCFL 5–6 or HSK 5–6."}
+];
+var PASS=3;
+function $(id){return document.getElementById(id)}
+function shuffle(a){a=a.slice();for(var i=a.length-1;i>0;i--){var j=Math.floor(Math.random()*(i+1));var t=a[i];a[i]=a[j];a[j]=t}return a}
+var seq,pos,answers,band0;
+function build(){
+  seq=[];
+  for(var b=1;b<=5;b++){seq=seq.concat(shuffle(ITEMS.filter(function(x){return x.band===b})).map(function(it){
+    var idx=shuffle([0,1,2,3]);
+    return {band:b,stem:it.stem,opts:idx.map(function(i){return it.options[i]}),correct:idx.indexOf(it.answer)};
+  }))}
+  answers=[];pos=0;
+}
+function bandScore(b){var s=0,n=0;seq.forEach(function(q,i){if(q.band===b){n++;if(answers[i]===q.correct)s++}});return s}
+function bandDone(b){var ok=true;seq.forEach(function(q,i){if(q.band===b&&answers[i]===undefined)ok=false});return ok}
+function show(id){['intro','quiz','result'].forEach(function(s){$(s).hidden=(s!==id)})}
+function render(){
+  var q=seq[pos];
+  $('qnum').textContent='Question '+(pos+1);
+  $('bar').style.width=(pos/20*100)+'%';
+  var st=$('stem');st.textContent='';var parts=q.stem.split('\n');parts.forEach(function(t,i){var sp=document.createElement('span');sp.className='sp'+((parts.length>1&&i===parts.length-1)?' qq':'');sp.textContent=t;st.appendChild(sp)});st.className='stem'+(/^[\x00-\x7F“”"?\s.,]+$/.test(q.stem.split('\n')[0])||/^Which word/.test(q.stem)?' en':'');
+  var o=$('opts');o.innerHTML='';
+  q.opts.forEach(function(t,i){
+    var d=document.createElement('div');d.className='opt';
+    var inp=document.createElement('input');inp.type='radio';inp.name='q';inp.id='o'+i;inp.value=i;
+    if(answers[pos]===i)inp.checked=true;
+    inp.addEventListener('change',function(){answers[pos]=i;$('next').disabled=false});
+    var lb=document.createElement('label');lb.htmlFor='o'+i;lb.textContent=t;
+    if(/[A-Za-z]/.test(t))lb.lang='en'; else lb.lang='zh-TW';
+    d.appendChild(inp);d.appendChild(lb);o.appendChild(d);
+  });
+  $('next').disabled=(answers[pos]===undefined||answers[pos]===-1);
+  $('next').textContent=(pos===19)?'See my result':'Next';
+  $('back').disabled=(pos===0);
+  var first=o.querySelector('input');
+  setTimeout(function(){$('qset').scrollIntoView({block:'nearest'});},0);
+}
+function advance(){
+  var q=seq[pos];
+  if(pos===19||(pos%4===3&&bandDone(q.band)&&bandScore(q.band)<2)){finish();return}
+  pos++;render();
+}
+function placement(){
+  var passed=0;
+  for(var b=1;b<=5;b++){
+    if(bandDone(b)&&bandScore(b)>=PASS)passed=b;else break;
+  }
+  return passed;
+}
+function finish(){
+  var p=placement(),r=RESULTS[p];
+  $('res-level').textContent=r.level;
+  $('res-tocfl').textContent=r.tocfl;$('res-hsk').textContent=r.hsk;
+  $('res-next').textContent=r.next;
+  var bs=$('bands');bs.innerHTML='';
+  for(var b=1;b<=5;b++){
+    var done=bandDone(b),sc=bandScore(b);
+    var row=document.createElement('div');row.className='band'+(done?'':' skipped');
+    var nm=document.createElement('span');nm.className='nm';nm.textContent=BAND_NAMES[b-1];
+    var dots=document.createElement('span');dots.className='dots';
+    for(var k=0;k<4;k++){var i=document.createElement('i');if(done&&k<sc)i.className='on';dots.appendChild(i)}
+    var s=document.createElement('span');s.className='sc';s.textContent=done?(sc+' / 4'):'not reached';
+    row.appendChild(nm);row.appendChild(dots);row.appendChild(s);bs.appendChild(row);
+  }
+  var text='Hi Cole, I took your Chinese level test. Result: '+r.level+' ('+r.tocfl+'; '+r.hsk+'). Scores: '+[1,2,3,4,5].map(function(b){return bandDone(b)?bandScore(b)+'/4':'-'}).join(', ')+'. I\'d like to book the free 20-minute call.';
+  $('mail').href='mailto:'+EMAIL+'?subject='+encodeURIComponent('My Chinese level test result')+'&body='+encodeURIComponent(text);
+  $('line').onclick=function(){
+    var done=function(m){$('toast').textContent=m};
+    try{navigator.clipboard.writeText(text).then(function(){done('Copied. Paste it into the LINE chat that just opened.')},function(){done('Could not copy automatically. Please type your result into LINE.')})}catch(e){done('Could not copy automatically. Please type your result into LINE.')}
+    window.open(LINE_URL,'_blank','noopener');
+  };
+  $('toast').textContent='';
+  show('result');
+  $('result').focus();window.scrollTo({top:0});
+}
+$('start').addEventListener('click',function(){build();show('quiz');render();window.scrollTo({top:0})});
+$('next').addEventListener('click',advance);
+$('idk').addEventListener('click',function(){answers[pos]=-1;advance()});
+$('back').addEventListener('click',function(){if(pos>0){pos--;render()}});
+$('again').addEventListener('click',function(){show('intro');window.scrollTo({top:0})});
+})();
+</script>
+</body>
+</html>
