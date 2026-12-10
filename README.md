@@ -6,7 +6,7 @@ A one-page static website for private Mandarin lessons in Taipei, taught in Engl
 - `index.html`: the whole site (styles, scripts and structured data are inline)
 - `headshot.jpg`, `classroom.jpg`, `classroom-800.jpg`: photos
 - `og-image.jpg`: social-share preview image (1200x630)
-- `apple-touch-icon.png`: iPhone home-screen icon
+- `logo.png`, `logo-nav.png`, `favicon.png`, `apple-touch-icon.png`: logo and icons
 - `robots.txt`, `sitemap.xml`: search engine files
 
 ## Before launch
