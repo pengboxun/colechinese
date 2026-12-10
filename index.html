@@ -7,13 +7,13 @@
 <meta name="claude:search" content="A one-page website for a private Mandarin Chinese tutor in Taipei who teaches in English. It has a hero with a headshot, who the lessons are for, a menu of what lessons cover (HSK 1-6, TOCFL, conversation, pronunciation) and real-life practice outings, how lessons work, pricing for in-person and online sessions, an about section, an FAQ and contact buttons. Styled in green, white and grey; similar to a personal tutoring or coaching landing page.">
 <meta name="description" content="Learn Mandarin from a tutor who learned it as a second language. Private lessons in Taipei, taught in English by Cole Peterson: NTU TCSL master's student with 200+ university teaching hours. Free 20-minute intro call. In person across Taipei or online. HSK 1–6 and TOCFL prep, plus real-life practice around Taipei.">
 <meta name="author" content="Cole Peterson">
-<!-- TODO: replace https://www.example.com/ with your real domain everywhere (canonical, og:url, JSON-LD, sitemap.xml, robots.txt) -->
-<link rel="canonical" href="https://www.example.com/">
+<!-- NOTE: URLs use the GitHub Pages address. If you buy a custom domain, replace https://pengboxun.github.io/colechinese/ everywhere (canonical, og:url, JSON-LD, sitemap.xml, robots.txt). -->
+<link rel="canonical" href="https://pengboxun.github.io/colechinese/">
 <meta property="og:type" content="website">
 <meta property="og:title" content="Chinese Tutor in Taipei for English Speakers | Cole Peterson">
 <meta property="og:description" content="Private Mandarin lessons in Taipei, taught in English. In person or online.">
-<meta property="og:url" content="https://www.example.com/">
-<meta property="og:image" content="https://www.example.com/og-image.jpg">
+<meta property="og:url" content="https://pengboxun.github.io/colechinese/">
+<meta property="og:image" content="https://pengboxun.github.io/colechinese/og-image.jpg">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
 <meta property="og:image:alt" content="Cole Peterson, Chinese tutor in Taipei">
@@ -30,11 +30,11 @@
   "@graph": [
     {
       "@type": "ProfessionalService",
-      "@id": "https://www.example.com/#business",
+      "@id": "https://pengboxun.github.io/colechinese/#business",
       "name": "Cole Peterson – Chinese Tutoring in Taipei",
-      "url": "https://www.example.com/",
-      "image": "https://www.example.com/headshot.jpg",
-      "logo": "https://www.example.com/logo.png",
+      "url": "https://pengboxun.github.io/colechinese/",
+      "image": "https://pengboxun.github.io/colechinese/headshot.jpg",
+      "logo": "https://pengboxun.github.io/colechinese/logo.png",
       "description": "Private Mandarin Chinese lessons in Taipei, taught in English, in person or online.",
       "areaServed": {
         "@type": "City",
@@ -46,12 +46,12 @@
         "zh-TW"
       ],
       "founder": {
-        "@id": "https://www.example.com/#cole"
+        "@id": "https://pengboxun.github.io/colechinese/#cole"
       }
     },
     {
       "@type": "Person",
-      "@id": "https://www.example.com/#cole",
+      "@id": "https://pengboxun.github.io/colechinese/#cole",
       "name": "Cole Peterson",
       "alternateName": "彭伯勳",
       "jobTitle": "Mandarin Chinese Tutor",
@@ -190,7 +190,7 @@ header.nav{position:sticky;top:0;z-index:50;background:rgba(255,255,255,.9);-web
 .nav nav a.btn{color:#fff;padding:10px 20px;font-size:.92rem;flex:none}
 .nav-cta-m{display:none}
 .menu-btn{flex:none;min-width:44px;min-height:44px;display:none;background:none;border:0;padding:8px;place-items:center;cursor:pointer;color:var(--g900)}
-@media(max-width:980px){
+@media(max-width:1100px){
   .menu-btn{display:grid}
   .nav-cta-m{display:inline-flex;margin-left:auto;margin-right:6px;padding:9px 16px;font-size:.9rem;flex:none}
   .nav nav{position:absolute;top:68px;left:0;right:0;background:#fff;border-bottom:1px solid var(--grey200);box-shadow:0 14px 24px rgba(14,59,41,.1);flex-direction:column;align-items:stretch;gap:0;padding:8px 24px 20px;display:none}
@@ -260,6 +260,26 @@ header.nav{position:sticky;top:0;z-index:50;background:rgba(255,255,255,.9);-web
 .wild li svg{flex:none;margin-top:3px;color:var(--g200)}
 @media(max-width:900px){.wild{grid-template-columns:1fr;padding:36px 24px;gap:28px}.wild::after{display:none}}
 
+/* level-test promo */
+.nav nav a.nav-test{background:var(--g100);color:var(--g800);font-weight:600;border-radius:999px;padding:8px 14px}
+.nav nav a.nav-test:hover{background:var(--g200);color:var(--g900)}
+@media(max-width:1100px){.nav nav a.nav-test{background:none;border-radius:0;padding:12px 0;color:var(--g700);order:5}.nav nav a.btn{order:10}}
+.btn-shine{position:relative;overflow:hidden;background:linear-gradient(135deg,#fff,#eaf6ef);color:var(--g800);font-size:1.05rem;padding:16px 30px;box-shadow:0 8px 24px rgba(0,0,0,.22)}
+.btn-shine::after{content:"";position:absolute;top:0;left:-70%;width:45%;height:100%;background:linear-gradient(100deg,transparent,rgba(27,107,70,.28),transparent);transform:skewX(-20deg);animation:shine 3.2s ease-in-out infinite}
+@keyframes shine{0%,55%{left:-70%}100%{left:130%}}
+.btn-shine:hover{background:#fff}
+.btn-shine.on-light{background:linear-gradient(135deg,#23805a,#14513a);color:#fff;font-size:1rem;padding:14px 26px;box-shadow:0 6px 18px rgba(27,107,70,.35)}
+.btn-shine.on-light:hover{background:linear-gradient(135deg,#1b6b46,#0e3b29)}
+.btn-shine.on-light::after{background:linear-gradient(100deg,transparent,rgba(255,255,255,.45),transparent)}
+@media(prefers-reduced-motion:reduce){.btn-shine::after{animation:none;display:none}}
+.testband{padding:0 0 8px;margin-top:-28px;position:relative;z-index:2}
+.tb-card{background:radial-gradient(120% 140% at 0% 0%,#1b6b46 0%,#14513a 45%,#0e3b29 100%);border-radius:var(--r-lg);padding:44px 48px;display:grid;grid-template-columns:1.4fr .6fr;gap:32px;align-items:center;color:#dcebe3;box-shadow:var(--shadow);overflow:hidden;position:relative}
+.tb-card h2{color:#fff;margin-bottom:.3em}
+.tb-card .eyebrow{color:var(--g200)}
+.tb-card p{color:#bcd6c8;max-width:34em;margin-bottom:22px}
+.tb-card .btn:focus-visible{outline-color:#fff}
+.tb-art{text-align:center;font-family:var(--serif);font-size:clamp(2.2rem,4vw,3.2rem);line-height:1.15;color:rgba(255,255,255,.14);font-weight:700}
+@media(max-width:760px){.tb-card{grid-template-columns:1fr;padding:32px 24px}.tb-art{display:none}.testband{margin-top:-20px}}
 /* how */
 .how{background:var(--grey100)}
 .how .grid{display:grid;grid-template-columns:1fr 1fr;gap:64px;align-items:start}
@@ -365,6 +385,7 @@ details p{color:var(--grey700);padding:0 40px 20px 0;margin:0}
       <a href="#pricing">Pricing</a>
       <a href="#about">About</a>
       <a href="#faq">FAQ</a>
+      <a class="nav-test" href="level-test.html">Free level test</a>
       <a class="btn btn-primary" href="#contact">Free intro call</a>
     </nav>
   </div>
@@ -382,9 +403,10 @@ details p{color:var(--grey700);padding:0 40px 20px 0;margin:0}
         <a class="btn btn-primary" href="https://line.me/ti/p/~cole.peterson" target="_blank" rel="noopener">
           <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 3C6.5 3 2 6.6 2 11c0 2.5 1.4 4.7 3.7 6.2-.1.6-.5 2.1-.6 2.4 0 0-.1.3.1.4.2.1.4 0 .4 0 .5-.1 2.8-1.8 3.9-2.5.8.2 1.6.3 2.5.3 5.5 0 10-3.6 10-8S17.5 3 12 3z"/></svg>
           Book a free 20-minute call</a>
-        <a class="btn btn-ghost" href="#pricing">See pricing</a>
+        <a class="btn btn-shine on-light" href="level-test.html">Free level test
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
       </div>
-      <p class="mini">Free, online, no commitment. No LINE? <a href="mailto:colemattpeterson@gmail.com">Email me</a>.<br>Not sure of your level? <a href="level-test.html">Take the free 5-minute level test</a>.</p>
+      <p class="mini">Free, online, no commitment. No LINE? <a href="mailto:colemattpeterson@gmail.com">Email me</a>.</p>
       <ul class="why">
         <li><strong>I learned it too.</strong> I learned Mandarin as a second language, so I remember what's hard and what actually helps.</li>
         <li><strong>Clear explanations in English.</strong> Tones, grammar and word order explained in the language you think in, not just repeated back in Chinese.</li>
@@ -394,6 +416,21 @@ details p{color:var(--grey700);padding:0 40px 20px 0;margin:0}
     <div class="portrait">
       <div class="frame"><img src="headshot.jpg" width="900" height="1125" alt="Cole Peterson, Mandarin tutor in Taipei, in a white shirt and green tie" fetchpriority="high"></div>
       <div class="badge"><div><strong>200+</strong><span>university classroom<br>teaching hours</span></div></div>
+    </div>
+  </div>
+</section>
+
+<section class="testband" aria-labelledby="tb-h">
+  <div class="wrap">
+    <div class="tb-card">
+      <div class="tb-txt">
+        <span class="eyebrow">Free level test</span>
+        <h2 id="tb-h">What's your Chinese level?</h2>
+        <p>Answer up to 20 reading and vocabulary questions in about 5 minutes and get an estimate of your TOCFL and HSK level, plus a suggestion for where to start.</p>
+        <a class="btn btn-shine" href="level-test.html">Take the free level test
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+      </div>
+      <div class="tb-art" aria-hidden="true"><span lang="zh-TW">你的中文<br>到底有<br>多好？</span></div>
     </div>
   </div>
 </section>
